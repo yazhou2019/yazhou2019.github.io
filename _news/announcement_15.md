@@ -5,4 +5,5 @@ inline: true
 related_posts: false
 ---
 
-Paper on ‘Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study’ has been accepted by eClinicalMedicine.[\[link\]](https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370\(26\)00584-5/fulltext)
+Paper on ‘Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study’ has been accepted by eClinicalMedicine.
+[[link]](https://doi.org/10.1016/j.eclinm.2026.104331)
