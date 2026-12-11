@@ -11,10 +11,23 @@
       See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
       https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
     -->
-    {% if site.imagemagick.enabled %}
+    {%- capture webp_srcset -%}
+      {%- if site.imagemagick.enabled -%}
+        {%- assign separator = '' -%}
+        {%- for width in site.imagemagick.widths -%}
+          {%- assign webp_path = img_path | append: '-' | append: width | append: '.webp' -%}
+          {%- assign webp_exists = webp_path | output_file_exists -%}
+          {%- if webp_exists -%}
+            {{- separator -}}{{ webp_path | relative_url }} {{ width }}w
+            {%- assign separator = ', ' -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endcapture -%}
+    {% if webp_srcset != empty %}
       <source
         class="responsive-img-srcset"
-        srcset="{% for i in site.imagemagick.widths %}{{ img_path | relative_url }}-{{ i }}.webp {{i}}w,{% endfor %}"
+        srcset="{{ webp_srcset }}"
         {% if include.sizes %}
           sizes="{{include.sizes}}"
         {% else %}

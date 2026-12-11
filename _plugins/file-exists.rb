@@ -18,6 +18,14 @@ module Jekyll
             "#{File.exist?(file_path.strip!)}"
         end
     end
+
+    module OutputFileFilter
+        def output_file_exists(path)
+            site = @context.registers[:site]
+            File.file?(site.in_dest_dir(path))
+        end
+    end
 end
 
 Liquid::Template.register_tag('file_exists', Jekyll::FileExistsTag)
+Liquid::Template.register_filter(Jekyll::OutputFileFilter)
