@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-09-16 07:59:00-0400
+date: 2026-01-29 12:14:52 +0000
 inline: true
 related_posts: false
 ---
 
-Paper on ‘Bridging Performance Gaps for Foundation Models: A Post-Training Strategy for ECGFounder’ is now on arXiv. [[link]](https://arxiv.org/abs/2509.12991)
+The revised version of ‘Bridging Performance Gaps for ECG Foundation Models: A Post-Training Strategy’ is now on arXiv. [[link]](https://arxiv.org/abs/2509.12991v2)
