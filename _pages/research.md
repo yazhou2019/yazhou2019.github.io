@@ -3,7 +3,7 @@ layout: page
 title: Research
 permalink: /research/
 nav: true
-nav_order: 4
+nav_order: 1
 stylesheet: /assets/css/professional-services.css
 ---
 
@@ -13,6 +13,7 @@ stylesheet: /assets/css/professional-services.css
 - Nonlinear regression
 - Self-supervised learning
 - Foundation models
+- Medical artificial intelligence
 
 ### Support
 
